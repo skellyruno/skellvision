@@ -1,0 +1,1 @@
+First attempt failed: binary horse image is bool; cv2.resize rejects it. Fixed conversion to explicit uint8 0/255, regression added. No trained model was produced by failed run.

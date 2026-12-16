@@ -1,0 +1,68 @@
+{
+  "teacher_sha256": "133b396f2e9e103c538169ad6ec802047fd89b3b9cb3bdade973833829bdc7e2",
+  "train_sources": [
+    "coffee",
+    "chelsea",
+    "rocket",
+    "immunohistochemistry"
+  ],
+  "validation_sources": [
+    "camera",
+    "brick"
+  ],
+  "test_sources": [
+    "grass",
+    "gravel",
+    "colorwheel",
+    "moon"
+  ],
+  "candidates": [
+    {
+      "width": 16,
+      "parameters": 3632,
+      "validation_mse": 0.02773151360452175
+    },
+    {
+      "width": 32,
+      "parameters": 7232,
+      "validation_mse": 0.0213190745562315
+    },
+    {
+      "width": 64,
+      "parameters": 14432,
+      "validation_mse": 0.017277942970395088
+    }
+  ],
+  "selected_width": 64,
+  "seed": 606,
+  "test_queries": 192,
+  "teacher": {
+    "top1": 0.859375,
+    "mean_rank": 1.796875,
+    "queries": 192
+  },
+  "student": {
+    "top1": 0.8177083134651184,
+    "mean_rank": 1.9739583730697632,
+    "queries": 192
+  },
+  "int8": {
+    "top1": 0.8125,
+    "mean_rank": 2.0052082538604736,
+    "queries": 192
+  },
+  "baseline": {
+    "top1": 0.9791666865348816,
+    "mean_rank": 1.0364583730697632,
+    "queries": 192
+  },
+  "student_teacher_mse": 0.022006819024682045,
+  "quantization_mse": 3.738789746421389e-05,
+  "fp32_payload_bytes": 57728,
+  "int8_payload_bytes_excluding_metadata": 14720,
+  "engine": "x86",
+  "fp32_seconds_per_batch32": 0.00025537253999573294,
+  "int8_seconds_per_batch32": 0.00024011045999941416,
+  "teacher_seconds_per_batch32": 0.0014199123100024735,
+  "note": "Frozen R5 local teacher, not cross-upstream-model distillation; test sources reused from R5 with new patch seeds. CPU dynamic int8, not GPU VRAM qualification."
+}
