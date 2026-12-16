@@ -1,0 +1,20 @@
+test_actual_video_probe (test_skellvision.Tests.test_actual_video_probe) ... ok
+test_bad_frames (test_skellvision.Tests.test_bad_frames) ... ok
+test_bad_job (test_skellvision.Tests.test_bad_job) ... ok
+test_bad_prompt (test_skellvision.Tests.test_bad_prompt) ... ok
+test_bad_seed (test_skellvision.Tests.test_bad_seed) ... ok
+test_bad_size (test_skellvision.Tests.test_bad_size) ... ok
+test_command (test_skellvision.Tests.test_command) ... ok
+test_cpu_fails_closed (test_skellvision.Tests.test_cpu_fails_closed) ... ok
+test_dataset (test_skellvision.Tests.test_dataset) ... ok
+test_image (test_skellvision.Tests.test_image) ... ok
+test_missing_weights (test_skellvision.Tests.test_missing_weights) ... ok
+test_no_overwrite (test_skellvision.Tests.test_no_overwrite) ... ok
+test_plan (test_skellvision.Tests.test_plan) ... ok
+test_requires_approval (test_skellvision.Tests.test_requires_approval) ... ok
+test_worker_pipeline_synthetic (test_skellvision.Tests.test_worker_pipeline_synthetic) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.857s
+
+OK

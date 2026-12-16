@@ -1,0 +1,270 @@
+{
+  "train": [
+    [
+      "astronaut",
+      "coffee"
+    ],
+    [
+      "chelsea",
+      "rocket"
+    ],
+    [
+      "brick",
+      "camera"
+    ]
+  ],
+  "validation": [
+    [
+      "grass",
+      "gravel"
+    ],
+    [
+      "moon",
+      "colorwheel"
+    ]
+  ],
+  "test": [
+    [
+      "coins",
+      "page"
+    ],
+    [
+      "hubble_deep_field",
+      "horse"
+    ],
+    [
+      "text",
+      "clock"
+    ],
+    [
+      "cell",
+      "retina"
+    ]
+  ],
+  "candidates": [
+    {
+      "width": 4,
+      "validation_mse": 0.00035535948700271547
+    },
+    {
+      "width": 8,
+      "validation_mse": 0.00035328336525708437
+    },
+    {
+      "width": 16,
+      "validation_mse": 0.0003507334622554481
+    }
+  ],
+  "winner": 16,
+  "layered": {
+    "coins-page": {
+      "noisy": {
+        "mse": 0.0007543453248217702,
+        "psnr_db": 31.22429796925962,
+        "temporal_delta_mae": 0.030958563089370728,
+        "boundary_mse": 0.0007518694619648159
+      },
+      "spatial": {
+        "mse": 0.0016493978910148144,
+        "psnr_db": 27.826745650785835,
+        "temporal_delta_mae": 0.02776433154940605,
+        "boundary_mse": 0.004770572762936354
+      },
+      "r5": {
+        "mse": 0.0004567094147205353,
+        "psnr_db": 33.403600356471415,
+        "temporal_delta_mae": 0.021426986902952194,
+        "boundary_mse": 0.0005881183315068483
+      },
+      "r6_fixed": {
+        "mse": 0.0005817845812998712,
+        "psnr_db": 32.35237792791808,
+        "temporal_delta_mae": 0.025534367188811302,
+        "boundary_mse": 0.0006834152736701071
+      },
+      "learned": {
+        "mse": 0.0003219305945094675,
+        "psnr_db": 34.92237748399023,
+        "temporal_delta_mae": 0.01757410541176796,
+        "boundary_mse": 0.000400892342440784
+      }
+    },
+    "hubble_deep_field-horse": {
+      "noisy": {
+        "mse": 0.000673723581712693,
+        "psnr_db": 31.71518251180112,
+        "temporal_delta_mae": 0.028969909995794296,
+        "boundary_mse": 0.0005546853062696755
+      },
+      "spatial": {
+        "mse": 0.003490871749818325,
+        "psnr_db": 24.570661063188304,
+        "temporal_delta_mae": 0.034295886754989624,
+        "boundary_mse": 0.014980173669755459
+      },
+      "r5": {
+        "mse": 0.0005085982847958803,
+        "psnr_db": 32.93625108778754,
+        "temporal_delta_mae": 0.022254357114434242,
+        "boundary_mse": 0.0010802067117765546
+      },
+      "r6_fixed": {
+        "mse": 0.0005353162996470928,
+        "psnr_db": 32.7138953274394,
+        "temporal_delta_mae": 0.024601833894848824,
+        "boundary_mse": 0.0004864315560553223
+      },
+      "learned": {
+        "mse": 0.0002915093209594488,
+        "psnr_db": 35.353475541930074,
+        "temporal_delta_mae": 0.016735635697841644,
+        "boundary_mse": 0.00031309103360399604
+      }
+    },
+    "text-clock": {
+      "noisy": {
+        "mse": 0.0007569308509118855,
+        "psnr_db": 31.209437934709875,
+        "temporal_delta_mae": 0.031037624925374985,
+        "boundary_mse": 0.0007517063640989363
+      },
+      "spatial": {
+        "mse": 0.00047071208246052265,
+        "psnr_db": 33.27244653874012,
+        "temporal_delta_mae": 0.016617927700281143,
+        "boundary_mse": 0.0005692905979231
+      },
+      "r5": {
+        "mse": 0.0003825280291493982,
+        "psnr_db": 34.17336737088325,
+        "temporal_delta_mae": 0.0194084495306015,
+        "boundary_mse": 0.00046661446685902774
+      },
+      "r6_fixed": {
+        "mse": 0.0005658343434333801,
+        "psnr_db": 32.473106964849705,
+        "temporal_delta_mae": 0.025099532678723335,
+        "boundary_mse": 0.0007137557258829474
+      },
+      "learned": {
+        "mse": 0.0002511265338398516,
+        "psnr_db": 36.00107397635832,
+        "temporal_delta_mae": 0.015344525687396526,
+        "boundary_mse": 0.0002943725266959518
+      }
+    },
+    "cell-retina": {
+      "noisy": {
+        "mse": 0.0007494016317650676,
+        "psnr_db": 31.252853655979816,
+        "temporal_delta_mae": 0.030799075961112976,
+        "boundary_mse": 0.0006719963857904077
+      },
+      "spatial": {
+        "mse": 0.000409289583330974,
+        "psnr_db": 33.87969308272994,
+        "temporal_delta_mae": 0.016796285286545753,
+        "boundary_mse": 0.002427436411380768
+      },
+      "r5": {
+        "mse": 0.0003757778031285852,
+        "psnr_db": 34.25068876879128,
+        "temporal_delta_mae": 0.018989497795701027,
+        "boundary_mse": 0.00047228633775375783
+      },
+      "r6_fixed": {
+        "mse": 0.000611380732152611,
+        "psnr_db": 32.13688252315289,
+        "temporal_delta_mae": 0.026698075234889984,
+        "boundary_mse": 0.0005381302908062935
+      },
+      "learned": {
+        "mse": 0.0002005091228056699,
+        "psnr_db": 36.97865862973829,
+        "temporal_delta_mae": 0.014101056382060051,
+        "boundary_mse": 0.00028098022448830307
+      }
+    }
+  },
+  "encoded": {
+    "a.mp4": {
+      "sha256": "a6f96e13dfd69423d1c6cc883d6d0886fd8ae5c69f5a87661c5698ce8bf991b5",
+      "fps": 10.0,
+      "scores": {
+        "noisy": {
+          "mse": 0.000753032392822206,
+          "psnr_db": 31.23186341566425,
+          "temporal_delta_mae": 0.030957553535699844
+        },
+        "spatial": {
+          "mse": 0.0005905128782615066,
+          "psnr_db": 32.2877062659082,
+          "temporal_delta_mae": 0.013130373321473598
+        },
+        "r5": {
+          "mse": 0.00039320276118814945,
+          "psnr_db": 34.05383441082612,
+          "temporal_delta_mae": 0.01680660806596279
+        },
+        "learned": {
+          "mse": 0.00018988588999491185,
+          "psnr_db": 37.21507305536911,
+          "temporal_delta_mae": 0.012995853088796139
+        }
+      }
+    },
+    "b.mp4": {
+      "sha256": "fc7e05ed802c94d74e9005e3bc53d5abfd36ab4b63be1602f6cfe697b789c418",
+      "fps": 10.0,
+      "scores": {
+        "noisy": {
+          "mse": 0.0004835778090637177,
+          "psnr_db": 33.15533636724206,
+          "temporal_delta_mae": 0.020124997943639755
+        },
+        "spatial": {
+          "mse": 0.00038074972690083086,
+          "psnr_db": 34.19360399496857,
+          "temporal_delta_mae": 0.010019236244261265
+        },
+        "r5": {
+          "mse": 0.00027002039132639766,
+          "psnr_db": 35.6860343767013,
+          "temporal_delta_mae": 0.010888621211051941
+        },
+        "learned": {
+          "mse": 0.00018956013082060963,
+          "psnr_db": 37.222530002540815,
+          "temporal_delta_mae": 0.00894103478640318
+        }
+      }
+    },
+    "world.mp4": {
+      "sha256": "71944d7430c461f0cd6e7fd10cee7eb72786352a3678fc7bc0ae3d410f72aece",
+      "fps": 10.0,
+      "scores": {
+        "noisy": {
+          "mse": 0.0004829229728784412,
+          "psnr_db": 33.16122134510543,
+          "temporal_delta_mae": 0.020100664347410202
+        },
+        "spatial": {
+          "mse": 0.00037949541001580656,
+          "psnr_db": 34.20793472513856,
+          "temporal_delta_mae": 0.009992443956434727
+        },
+        "r5": {
+          "mse": 0.00026834665914066136,
+          "psnr_db": 35.71303807218039,
+          "temporal_delta_mae": 0.010860935784876347
+        },
+        "learned": {
+          "mse": 0.0001887448161141947,
+          "psnr_db": 37.24124967454622,
+          "temporal_delta_mae": 0.008920300751924515
+        }
+      }
+    }
+  },
+  "note": "All layered sequences are synthetic transforms of distinct photo sources per split. Encoded rendered fixtures reused from earlier experiments. No foundation model or cinematic generalization claim."
+}

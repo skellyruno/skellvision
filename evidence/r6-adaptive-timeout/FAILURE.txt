@@ -1,0 +1,1 @@
+Training wrote checkpoint but evaluation exceeded 30-second local command deadline; no complete metrics or promotion. Re-run with bounded encoded audit.

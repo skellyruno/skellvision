@@ -1,0 +1,31 @@
+{
+  "dataset": "skimage.data.stereo_motorcycle (captured rectified stereo pair)",
+  "seed": 707,
+  "query_count": 128,
+  "candidate_spacing_px": 2,
+  "metrics": {
+    "conventional": {
+      "queries": 128,
+      "within_3px": 121,
+      "median_error_px": 0.6570591926574707,
+      "accepted": 103,
+      "accepted_within_3px": 98
+    },
+    "learned": {
+      "queries": 128,
+      "within_3px": 118,
+      "median_error_px": 0.6520586013793945,
+      "accepted": 111,
+      "accepted_within_3px": 104
+    },
+    "equal_fusion": {
+      "queries": 128,
+      "within_3px": 120,
+      "median_error_px": 0.65008544921875,
+      "accepted": 112,
+      "accepted_within_3px": 105
+    }
+  },
+  "elapsed_seconds": 1.026675296000576,
+  "limitations": "Single scene; locally planar textured patches selected using known disparity. No temporal, occlusion, semantic or character identity qualification. Fixed thresholds not calibrated for deployment."
+}

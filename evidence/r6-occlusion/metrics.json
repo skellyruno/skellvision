@@ -1,0 +1,232 @@
+{
+  "layered": {
+    "grass-coffee": {
+      "metrics": {
+        "identity": {
+          "mse": 0.0007513638702221215,
+          "psnr_db": 31.241496920786144,
+          "temporal_delta_mae": 0.030844135209918022,
+          "occlusion_boundary_mse": 0.0007525840192101896
+        },
+        "r5": {
+          "mse": 0.0005964013398624957,
+          "psnr_db": 32.24461389541252,
+          "temporal_delta_mae": 0.025339221581816673,
+          "occlusion_boundary_mse": 0.0006424938328564167
+        },
+        "spatial": {
+          "mse": 0.0030399516690522432,
+          "psnr_db": 25.171333210066308,
+          "temporal_delta_mae": 0.043742090463638306,
+          "occlusion_boundary_mse": 0.002896878868341446
+        },
+        "r6": {
+          "mse": 0.0006350163021124899,
+          "psnr_db": 31.972151253747654,
+          "temporal_delta_mae": 0.02717813104391098,
+          "occlusion_boundary_mse": 0.0007177266525104642
+        }
+      },
+      "audit": {
+        "supported_fraction": 0.39648902529761904,
+        "mean_weight": 0.2765257656574249
+      },
+      "boundary_pixels": 10560
+    },
+    "brick-rocket": {
+      "metrics": {
+        "identity": {
+          "mse": 0.0007521019433625042,
+          "psnr_db": 31.237232891435255,
+          "temporal_delta_mae": 0.03095831349492073,
+          "occlusion_boundary_mse": 0.0007526991539634764
+        },
+        "r5": {
+          "mse": 0.0004564593837130815,
+          "psnr_db": 33.40597860438662,
+          "temporal_delta_mae": 0.021641340106725693,
+          "occlusion_boundary_mse": 0.0005526852328330278
+        },
+        "spatial": {
+          "mse": 0.0012127530062571168,
+          "psnr_db": 29.162276401409763,
+          "temporal_delta_mae": 0.02679072692990303,
+          "occlusion_boundary_mse": 0.0021784489508718252
+        },
+        "r6": {
+          "mse": 0.0006026228074915707,
+          "psnr_db": 32.199544355894915,
+          "temporal_delta_mae": 0.026301704347133636,
+          "occlusion_boundary_mse": 0.0007035896996967494
+        }
+      },
+      "audit": {
+        "supported_fraction": 0.6232933407738095,
+        "mean_weight": 0.26803648471832275
+      },
+      "boundary_pixels": 10560
+    },
+    "gravel-chelsea": {
+      "metrics": {
+        "identity": {
+          "mse": 0.0007548520225100219,
+          "psnr_db": 31.221381769881745,
+          "temporal_delta_mae": 0.030962830409407616,
+          "occlusion_boundary_mse": 0.0007380868773907423
+        },
+        "r5": {
+          "mse": 0.0005745459930039942,
+          "psnr_db": 32.40675199859369,
+          "temporal_delta_mae": 0.02441239543259144,
+          "occlusion_boundary_mse": 0.000607773254159838
+        },
+        "spatial": {
+          "mse": 0.0026902309618890285,
+          "psnr_db": 25.702104333180028,
+          "temporal_delta_mae": 0.03872707858681679,
+          "occlusion_boundary_mse": 0.0021892793010920286
+        },
+        "r6": {
+          "mse": 0.0006173957954160869,
+          "psnr_db": 32.094363324726636,
+          "temporal_delta_mae": 0.026538165286183357,
+          "occlusion_boundary_mse": 0.0007011648849584162
+        }
+      },
+      "audit": {
+        "supported_fraction": 0.44776320684523807,
+        "mean_weight": 0.321901798248291
+      },
+      "boundary_pixels": 10560
+    },
+    "moon-astronaut": {
+      "metrics": {
+        "identity": {
+          "mse": 0.0007483463268727064,
+          "psnr_db": 31.258973686585477,
+          "temporal_delta_mae": 0.03075622208416462,
+          "occlusion_boundary_mse": 0.000707319297362119
+        },
+        "r5": {
+          "mse": 0.00042537838453426957,
+          "psnr_db": 33.712245824069555,
+          "temporal_delta_mae": 0.0199312511831522,
+          "occlusion_boundary_mse": 0.0006824216688983142
+        },
+        "spatial": {
+          "mse": 0.0012279371730983257,
+          "psnr_db": 29.108238531254074,
+          "temporal_delta_mae": 0.023572077974677086,
+          "occlusion_boundary_mse": 0.0065395524725317955
+        },
+        "r6": {
+          "mse": 0.0006171339773572981,
+          "psnr_db": 32.096205421084406,
+          "temporal_delta_mae": 0.02675836719572544,
+          "occlusion_boundary_mse": 0.0005481249536387622
+        }
+      },
+      "audit": {
+        "supported_fraction": 0.7335193452380953,
+        "mean_weight": 0.22330527007579803
+      },
+      "boundary_pixels": 10560
+    }
+  },
+  "encoded": {
+    "a.mp4": {
+      "sha256": "a6f96e13dfd69423d1c6cc883d6d0886fd8ae5c69f5a87661c5698ce8bf991b5",
+      "frames": 24,
+      "fps": 10.0,
+      "audit": {
+        "supported_fraction": 0.8812138310185185,
+        "mean_weight": 0.14524486660957336
+      },
+      "scores": {
+        "identity": {
+          "mse": 0.0007543835672549903,
+          "psnr_db": 31.224077804088623,
+          "temporal_delta_mae": 0.0309537835419178
+        },
+        "spatial": {
+          "mse": 0.00033241225173696876,
+          "psnr_db": 34.78322977776909,
+          "temporal_delta_mae": 0.013687333092093468
+        },
+        "r5": {
+          "mse": 0.00036924477899447083,
+          "psnr_db": 34.32685636760554,
+          "temporal_delta_mae": 0.016747551038861275
+        },
+        "r6": {
+          "mse": 0.0006410653004422784,
+          "psnr_db": 31.930977299549596,
+          "temporal_delta_mae": 0.026978788897395134
+        }
+      }
+    },
+    "b.mp4": {
+      "sha256": "fc7e05ed802c94d74e9005e3bc53d5abfd36ab4b63be1602f6cfe697b789c418",
+      "frames": 24,
+      "fps": 10.0,
+      "audit": {
+        "supported_fraction": 0.9389127604166667,
+        "mean_weight": 0.1592591404914856
+      },
+      "scores": {
+        "identity": {
+          "mse": 0.00048144548782147467,
+          "psnr_db": 33.17452879211421,
+          "temporal_delta_mae": 0.02005157619714737
+        },
+        "spatial": {
+          "mse": 0.00027146327192895114,
+          "psnr_db": 35.662889206887016,
+          "temporal_delta_mae": 0.009924293495714664
+        },
+        "r5": {
+          "mse": 0.00025435967836529016,
+          "psnr_db": 35.9455173284815,
+          "temporal_delta_mae": 0.01085507869720459
+        },
+        "r6": {
+          "mse": 0.0004048713599331677,
+          "psnr_db": 33.92682943564775,
+          "temporal_delta_mae": 0.017743196338415146
+        }
+      }
+    },
+    "world.mp4": {
+      "sha256": "71944d7430c461f0cd6e7fd10cee7eb72786352a3678fc7bc0ae3d410f72aece",
+      "frames": 24,
+      "fps": 10.0,
+      "audit": {
+        "supported_fraction": 0.9395283564814815,
+        "mean_weight": 0.16007064282894135
+      },
+      "scores": {
+        "identity": {
+          "mse": 0.0004810109094250947,
+          "psnr_db": 33.17845073627435,
+          "temporal_delta_mae": 0.020030928775668144
+        },
+        "spatial": {
+          "mse": 0.0002714386209845543,
+          "psnr_db": 35.66328359744901,
+          "temporal_delta_mae": 0.009912833571434021
+        },
+        "r5": {
+          "mse": 0.00025415426352992654,
+          "psnr_db": 35.94902600452761,
+          "temporal_delta_mae": 0.010837726294994354
+        },
+        "r6": {
+          "mse": 0.0004042353539261967,
+          "psnr_db": 33.93365706299142,
+          "temporal_delta_mae": 0.017713123932480812
+        }
+      }
+    }
+  },
+  "note": "Known occlusions on public photo textures, plus rendered fixtures; no real camera or generated-video quality claim. R5 a/world reused, b belongs to same local corpus."
+}

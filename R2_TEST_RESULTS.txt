@@ -1,0 +1,41 @@
+test_http (test_loopback.Loopback.test_http) ... ok
+test_redirect (test_loopback.Loopback.test_redirect) ... ok
+test_budget (test_portfolio.Portfolio.test_budget) ... ok
+test_compare (test_portfolio.Portfolio.test_compare) ... ok
+test_duplicate (test_portfolio.Portfolio.test_duplicate) ... ok
+test_eligible (test_portfolio.Portfolio.test_eligible) ... ok
+test_leakage (test_portfolio.Portfolio.test_leakage) ... ok
+test_missing (test_portfolio.Portfolio.test_missing) ... ok
+test_nan (test_portfolio.Portfolio.test_nan) ... ok
+test_protocol (test_portfolio.Portfolio.test_protocol) ... ok
+test_router (test_portfolio.Portfolio.test_router) ... ok
+test_router_missing (test_portfolio.Portfolio.test_router_missing) ... ok
+test_task (test_portfolio.Portfolio.test_task) ... ok
+test_unknown (test_portfolio.Portfolio.test_unknown) ... ok
+test_bad_binding (test_portfolio.Workflow.test_bad_binding) ... ok
+test_bad_receipt (test_portfolio.Workflow.test_bad_receipt) ... ok
+test_path (test_portfolio.Workflow.test_path) ... ok
+test_prepare (test_portfolio.Workflow.test_prepare) ... ok
+test_requires_approval (test_portfolio.Workflow.test_requires_approval) ... ok
+test_submission (test_portfolio.Workflow.test_submission) ... ok
+test_unapproved (test_portfolio.Workflow.test_unapproved) ... ok
+test_actual_video_probe (test_skellvision.Tests.test_actual_video_probe) ... ok
+test_bad_frames (test_skellvision.Tests.test_bad_frames) ... ok
+test_bad_job (test_skellvision.Tests.test_bad_job) ... ok
+test_bad_prompt (test_skellvision.Tests.test_bad_prompt) ... ok
+test_bad_seed (test_skellvision.Tests.test_bad_seed) ... ok
+test_bad_size (test_skellvision.Tests.test_bad_size) ... ok
+test_command (test_skellvision.Tests.test_command) ... ok
+test_cpu_fails_closed (test_skellvision.Tests.test_cpu_fails_closed) ... ok
+test_dataset (test_skellvision.Tests.test_dataset) ... ok
+test_image (test_skellvision.Tests.test_image) ... ok
+test_missing_weights (test_skellvision.Tests.test_missing_weights) ... ok
+test_no_overwrite (test_skellvision.Tests.test_no_overwrite) ... ok
+test_plan (test_skellvision.Tests.test_plan) ... ok
+test_requires_approval (test_skellvision.Tests.test_requires_approval) ... ok
+test_worker_pipeline_synthetic (test_skellvision.Tests.test_worker_pipeline_synthetic) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 4.588s
+
+OK

@@ -1,0 +1,62 @@
+{
+  "train_sources": [
+    "coffee",
+    "chelsea",
+    "rocket",
+    "immunohistochemistry"
+  ],
+  "validation_sources": [
+    "camera",
+    "brick"
+  ],
+  "test_sources": [
+    "grass",
+    "gravel",
+    "colorwheel",
+    "moon"
+  ],
+  "train_seed": 11,
+  "validation_seed": 22,
+  "test_seed": 33,
+  "torch": "2.10.0+cpu",
+  "train_seconds": 1.640039383000385,
+  "history": [
+    {
+      "updates": 20,
+      "validation_top1": 0.75,
+      "loss": 0.6680246591567993
+    },
+    {
+      "updates": 40,
+      "validation_top1": 0.8125,
+      "loss": 0.11040662974119186
+    },
+    {
+      "updates": 60,
+      "validation_top1": 0.8125,
+      "loss": 0.3218211233615875
+    },
+    {
+      "updates": 80,
+      "validation_top1": 0.875,
+      "loss": 0.2327941358089447
+    },
+    {
+      "updates": 100,
+      "validation_top1": 0.8541666865348816,
+      "loss": 0.11664892733097076
+    }
+  ],
+  "baseline": {
+    "top1": 0.9791666865348816,
+    "mean_rank": 1.0208333730697632,
+    "queries": 96
+  },
+  "learned": {
+    "top1": 0.9479166865348816,
+    "mean_rank": 1.0520833730697632,
+    "queries": 96
+  },
+  "parameters": 28056,
+  "claim": "photographic patch matching under bounded translations and color/noise perturbations only; no face or character identity validation"
+}

@@ -1,0 +1,47 @@
+{
+  "device": "cpu",
+  "seed": 73,
+  "torch": "2.10.0+cpu",
+  "sample_steps": 16,
+  "holdout_count": 32,
+  "models": {
+    "spatial": {
+      "train_seconds": 3.1734252010001,
+      "parameters": 7612,
+      "last_loss": 0.27440524101257324,
+      "updates": 300,
+      "motion_mae": 0.7977601289749146,
+      "foreground_mass": 48.826995849609375,
+      "frame_delta": 0.6047002673149109,
+      "finite": true,
+      "float_bytes": 30448,
+      "int8_payload_bytes": 7660,
+      "int8_restore_sample_mae": 0.0024165345821529627,
+      "int8_restored_metrics": {
+        "motion_mae": 0.7978523969650269,
+        "foreground_mass": 48.763668060302734,
+        "frame_delta": 0.6040725111961365,
+        "finite": true
+      }
+    },
+    "hybrid": {
+      "train_seconds": 3.292767453999886,
+      "parameters": 7861,
+      "last_loss": 0.23460350930690765,
+      "updates": 300,
+      "motion_mae": 0.7882318496704102,
+      "foreground_mass": 38.13528823852539,
+      "frame_delta": 0.48971298336982727,
+      "finite": true,
+      "float_bytes": 31444,
+      "int8_payload_bytes": 7941,
+      "int8_restore_sample_mae": 0.002978941425681114,
+      "int8_restored_metrics": {
+        "motion_mae": 0.7882028222084045,
+        "foreground_mass": 37.99078369140625,
+        "frame_delta": 0.4893433153629303,
+        "finite": true
+      }
+    }
+  }
+}
