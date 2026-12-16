@@ -1,0 +1,64 @@
+{
+  "device": "cpu",
+  "seed": 273,
+  "torch": "2.10.0+cpu",
+  "sample_steps": 16,
+  "objective": "motion-prior residual x0 prediction",
+  "holdout_count": 32,
+  "models": {
+    "spatial": {
+      "train_seconds": 5.741912645000184,
+      "parameters": 8908,
+      "last_loss": 0.006157394032925367,
+      "updates": 400,
+      "motion_mae": 0.00868644192814827,
+      "foreground_mass": 2.4398367404937744,
+      "frame_delta": 0.05301560088992119,
+      "finite": true,
+      "paired_pixel_mae": 0.022856533527374268,
+      "prior_paired_pixel_mae": 0.017026040703058243,
+      "float_bytes": 35632,
+      "int8_payload_bytes": 8956,
+      "int8_restore_sample_mae": 0.0002351542643737048,
+      "int8_restored_metrics": {
+        "motion_mae": 0.008709493093192577,
+        "foreground_mass": 2.4352645874023438,
+        "frame_delta": 0.052967946976423264,
+        "finite": true
+      }
+    },
+    "hybrid": {
+      "train_seconds": 5.658584049999945,
+      "parameters": 9157,
+      "last_loss": 0.006320161744952202,
+      "updates": 400,
+      "motion_mae": 0.009142128750681877,
+      "foreground_mass": 2.5167813301086426,
+      "frame_delta": 0.055500578135252,
+      "finite": true,
+      "paired_pixel_mae": 0.027147864922881126,
+      "prior_paired_pixel_mae": 0.017026040703058243,
+      "float_bytes": 36628,
+      "int8_payload_bytes": 9237,
+      "int8_restore_sample_mae": 0.0002276790328323841,
+      "int8_restored_metrics": {
+        "motion_mae": 0.009130298160016537,
+        "foreground_mass": 2.5164589881896973,
+        "frame_delta": 0.05556907877326012,
+        "finite": true
+      }
+    }
+  },
+  "synthetic_oracle": {
+    "motion_mae": 0.003577491035684943,
+    "foreground_mass": 2.707951307296753,
+    "frame_delta": 0.052914563566446304,
+    "finite": true
+  },
+  "analytic_prior": {
+    "motion_mae": 0.0014614007668569684,
+    "foreground_mass": 2.7664825916290283,
+    "frame_delta": 0.05497976019978523,
+    "finite": true
+  }
+}
