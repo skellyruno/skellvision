@@ -1,0 +1,115 @@
+{
+  "opencv": "4.13.0",
+  "numpy": "2.3.5",
+  "training_sources": [
+    "skimage astronaut",
+    "skimage coffee"
+  ],
+  "validation_sources": [
+    "skimage chelsea",
+    "skimage camera"
+  ],
+  "noise_sigma_8bit": 7,
+  "options": {
+    "learned": [
+      1.0,
+      0.05093607760554493
+    ],
+    "temporal_only": [
+      1.0,
+      0.0
+    ],
+    "conservative": [
+      0.6,
+      0.2
+    ],
+    "identity": [
+      0.0,
+      0.0
+    ]
+  },
+  "validation_mse": {
+    "learned": [
+      0.00029977085068821907,
+      0.0003338991664350033
+    ],
+    "temporal_only": [
+      0.00032378954347223043,
+      0.00035491373273544014
+    ],
+    "conservative": [
+      0.00033833127235993743,
+      0.00036988581996411085
+    ],
+    "identity": [
+      0.0007541012018918991,
+      0.000743458338547498
+    ]
+  },
+  "winner": "learned",
+  "test": {
+    "a.mp4": {
+      "sha256": "a6f96e13dfd69423d1c6cc883d6d0886fd8ae5c69f5a87661c5698ce8bf991b5",
+      "frames": 24,
+      "shape": [
+        24,
+        180,
+        320,
+        3
+      ],
+      "fps": 10.0,
+      "identity": {
+        "mse": 0.0007556641940027475,
+        "psnr_db": 31.21671155677467,
+        "temporal_delta_mae": 0.030996432527899742
+      },
+      "spatial": {
+        "mse": 0.000332339433953166,
+        "psnr_db": 34.78418124167651,
+        "temporal_delta_mae": 0.013708394020795822
+      },
+      "selected": {
+        "mse": 0.0003615196910686791,
+        "psnr_db": 34.418680427966414,
+        "temporal_delta_mae": 0.014126143418252468
+      },
+      "audit": {
+        "cut_pairs": 0,
+        "supported_fraction": 0.97140625
+      },
+      "cpu_seconds_features": 2.5514299840001513
+    },
+    "world.mp4": {
+      "sha256": "71944d7430c461f0cd6e7fd10cee7eb72786352a3678fc7bc0ae3d410f72aece",
+      "frames": 24,
+      "shape": [
+        24,
+        180,
+        320,
+        3
+      ],
+      "fps": 10.0,
+      "identity": {
+        "mse": 0.0004810632672160864,
+        "psnr_db": 33.17797803468258,
+        "temporal_delta_mae": 0.020054005086421967
+      },
+      "spatial": {
+        "mse": 0.00027111341478303075,
+        "psnr_db": 35.668489928506894,
+        "temporal_delta_mae": 0.009927402250468731
+      },
+      "selected": {
+        "mse": 0.00023738257004879415,
+        "psnr_db": 36.24551172531923,
+        "temporal_delta_mae": 0.009256457909941673
+      },
+      "audit": {
+        "cut_pairs": 0,
+        "supported_fraction": 0.976827980324074
+      },
+      "cpu_seconds_features": 1.494888193999941
+    }
+  },
+  "note": "rendered encoded videos, independent of photos, not camera footage; injected noise, original decoded frames as teacher; b.mp4 and world.mp4 belong to same content family; no foundation model generation or cinematic quality claim"
+}
